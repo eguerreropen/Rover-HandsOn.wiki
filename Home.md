@@ -4,15 +4,4 @@ Durante la competencia, nuestro robot autónomo deberá competir contra otro rob
 
 Después podrá iniciar la búsqueda de la bandera enemiga usando una cámara. Al capturarla, y transportarla hasta su “zona segura” gana la ronda. Si el robot sale de la pista, pierde la ronda inmediatamente, igualmente si intenta buscar la bandera antes de depositar la llave. Además, debe identificarse como equipo rojo o azul mediante un LED. El ganador será el primero que gane 2 de 3 rondas.  
 
-## Ideas Pendientes:
-  - Mapeo de la pista.
-  - Streamear el video a un telefono.
-    
-## Ideas implementadas:
-  - Usar GitHub.
-
-## Importante:
-
-## Notas:
-
 
