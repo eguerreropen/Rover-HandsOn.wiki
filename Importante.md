@@ -1,1 +1,1 @@
-.
+Qué no sé detecte la bandera como una linea
